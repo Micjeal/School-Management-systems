@@ -4,7 +4,7 @@ on:
   pull_request:
 jobs:
   validate:
-    runs-on: [self-hosted, linux]
+    runs-on: [self-hosted, windows]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
